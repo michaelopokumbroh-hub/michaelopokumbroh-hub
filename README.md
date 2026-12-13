@@ -21,3 +21,5 @@ Conference oral presentations in Taiwan and Ghana (2026).
 
 ## Contact
 Email michaelopokumbroh@gmail.com · LinkedIn https://www.linkedin.com/in/michael-opoku-mbroh-a5b311396 · GitHub https://github.com/michaelopokumbroh-hub
+## Acknowledgements
+This work is conducted under the supervision of Prof. Cheng-Ting Shih, China Medical University.
