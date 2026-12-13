@@ -18,3 +18,6 @@ Python · PyTorch · nnU-Net v2 · PyRadiomics · scikit-learn · MATLAB · 3D S
 ## Background
 Licensed diagnostic radiographer (Ghana) with clinical CT/MRI experience.
 Conference oral presentations in Taiwan and Ghana (2026).
+
+## Contact
+Email michaelopokumbroh@gmail.com · LinkedIn https://www.linkedin.com/in/michael-opoku-mbroh-a5b311396 · GitHub https://github.com/michaelopokumbroh-hub
