@@ -8,8 +8,8 @@ I build and evaluate medical imaging AI with a focus on trustworthiness under co
 ## Current research
 CT-based ovarian tumour segmentation and histotype/FIGO classification
 - 419 expert-reviewed tumour masks curated
-- 3D nnU-Net: mean Dice 0.854 internal (patient-grouped CV), 0.746 external cohort
-- Radiomics: macro ROC-AUC 0.789 histotype, 0.724 binary FIGO
+- 3D nnU-Net ovarian tumour segmentation: mean Dice 0.854, median 0.904 (patient-grouped cross-validation); conference abstract O-AI-004 (2026)
+- Ongoing: histotype/FIGO characterisation and generalisation to external cohorts (unpublished)
 - Investigating why aggregate metrics hide subgroup failures
 
 ## Tools
