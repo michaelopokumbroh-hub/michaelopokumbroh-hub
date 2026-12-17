@@ -7,7 +7,6 @@ I build and evaluate medical imaging AI with a focus on trustworthiness: patient
 
 ## Current research
 CT-based ovarian tumour segmentation and characterisation, under the supervision of Prof. Cheng-Ting Shih.
-- 419 expert-reviewed tumour masks curated
 - 3D nnU-Net ovarian tumour segmentation: mean Dice 0.854, median 0.904 (patient-grouped cross-validation)
 - Ongoing: histotype/FIGO characterisation and generalisation to external cohorts (unpublished)
 
