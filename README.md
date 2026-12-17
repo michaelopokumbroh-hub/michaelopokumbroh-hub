@@ -17,7 +17,7 @@ CT-based ovarian tumour segmentation and characterisation, under the supervision
 - [U-Net Segmentation Foundations](https://github.com/michaelopokumbroh-hub/unet-segmentation-foundations) — U-Net and ResNet34+U-Net segmentation
 - [Conditional DDPM](https://github.com/michaelopokumbroh-hub/Conditional-DDPM) — conditional diffusion model for multi-label image generation
 
-## Publication
+## Conference abstract & oral presentation
 Mbroh, M. O., Huang, C.-C., & Shih, C.-T. "Segmentation of ovarian tumors from CT images using a 3D full-resolution residual encoder nnU-Net." Conference abstract O-AI-004, 2026. [Proceedings](https://rad.w5.ctust.edu.tw/var/file/5/1005/img/819/385872705.pdf)
 
 ## Research interests
