@@ -5,8 +5,6 @@ MSc candidate, Biomedical Imaging and Radiological Science, China Medical Univer
 
 I build and evaluate medical imaging AI with a focus on trustworthiness: patient-level validation, calibration, subgroup performance, and honest failure analysis. My clinical background in CT/MRI radiography shapes how I design and judge these models.
 
-**Seeking a PhD position for Fall 2027** in medical imaging AI, trustworthy machine learning, and quantitative cancer imaging.
-
 ## Current research
 CT-based ovarian tumour segmentation and characterisation, under the supervision of Prof. Cheng-Ting Shih.
 - 419 expert-reviewed tumour masks curated
